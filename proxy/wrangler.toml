@@ -1,0 +1,11 @@
+name = "tangent-ai"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+# Comma-separated list of sites allowed to call this proxy.
+ALLOWED_ORIGIN = "https://YOUR-GITHUB-USERNAME.github.io"
+# MODEL = "claude-sonnet-4-5"
+
+# The API key is a secret. Set it with:
+#   npx wrangler secret put ANTHROPIC_API_KEY

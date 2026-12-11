@@ -1,0 +1,1 @@
+{ "name": "Tangent", "short_name": "Tangent", "start_url": "./", "display": "standalone", "background_color": "#F7F6F2", "theme_color": "#242622", "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }
